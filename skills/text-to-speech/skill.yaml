@@ -1,0 +1,5 @@
+name: text-to-speech
+description: Produce guarded local Windows WAV narration with provenance.
+version: 1
+capabilities: [text_to_speech, create_provenance_record]
+external_opt_in: false
